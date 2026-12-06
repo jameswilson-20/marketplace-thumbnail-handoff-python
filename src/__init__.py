@@ -1,0 +1,1 @@
+"""Marketplace thumbnail example package."""
